@@ -5,7 +5,9 @@
 
 -főoldal: Viki
 
--kosár: Panka ![kosár](images/kosar.png)
+-kosár: Panka 
+
+![kosár](images/kosar.png)
 
 -1 termék:
 
@@ -13,7 +15,9 @@
 
 ## Admin oldal
 
--felhasználók: Panka ![felhasználók](images/admin_felhasznalok.png)
+-felhasználók: Panka 
+
+![felhasználók](images/admin_felhasznalok.png)
 
 -termékek: Viki
 
