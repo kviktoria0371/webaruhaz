@@ -9,6 +9,8 @@
 
 -1 termék:
 
+-felhasználó profil:
+
 ## Admin oldal
 
 -felhasználók: Panka
@@ -24,3 +26,11 @@
 -játékok: Panka
 
 -PC:
+
+## CSS
+
+-formazas: közösen
+
+-menu:
+
+-elrendezes1:
