@@ -9,6 +9,10 @@ main {
 
 header {
     grid-area: h;
+    img {
+        max-width: 10%;
+        float: left;
+    }
 }
 
 nav {
