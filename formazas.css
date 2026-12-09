@@ -90,3 +90,17 @@ ul {
 a {
   text-decoration: none;
 }
+
+.reklamok {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.reklam {
+  border: 1px solid black;
+  margin: 5px;
+  text-align: justify;
+  p {
+    padding: 0px 5px 0px 5px;
+  }
+}
