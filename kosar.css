@@ -23,3 +23,20 @@ td, th {
 tr:nth-child(1) {
     font-size: 150%;
 }
+
+tr:nth-child(even) {
+    background-color: rgb(211, 211, 211);
+}
+
+tr:last-child {
+    border-top: 3px solid black;
+    th:nth-child(1) {
+        background-color: rgb(83, 230, 102);
+    }
+    th:nth-child(2) {
+        background-color: rgb(255, 226, 96);
+    }
+    th:nth-child(3) {
+        background-color: rgb(219, 41, 41);
+    }
+}
