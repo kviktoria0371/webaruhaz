@@ -102,6 +102,35 @@ a {
   text-decoration: none;
 }
 
+table, tr, td, th {
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+
+table {
+    width: 100%;
+}
+
+th {
+    text-align: center;
+}
+
+td, th {
+    height: 30px;
+}
+
+tr:nth-child(1) {
+    font-size: 150%;
+}
+
+tr:nth-child(even) {
+    background-color: rgb(211, 211, 211);
+}
+
+tr:nth-child(2) {
+    border-bottom: 2px solid black;
+}
+
 .reklamok {
   display: grid;
   grid-template-columns: 1fr;
