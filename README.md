@@ -7,9 +7,11 @@
 
 -kosár: Panka 
 
-![kosár](images/kosar.png)
+![kosár](assets/kosar.png)
 
--1 termék:
+-1 termék: Panka
+
+![1 termék](assets/1_termek.png)
 
 -felhasználó profil:
 
@@ -17,7 +19,7 @@
 
 -felhasználók: Panka 
 
-![felhasználók](images/admin_felhasznalok.png)
+![felhasználók](assets/admin_felhasznalok.png)
 
 -termékek: Viki
 
