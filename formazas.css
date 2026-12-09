@@ -57,6 +57,12 @@ article {
     text-align: center;
   }
 }
+
+.kartyak {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
 .kartyak .kartya {
   border: 4px solid pink;
   border-radius: 10px;
@@ -102,5 +108,34 @@ a {
   text-align: justify;
   p {
     padding: 0px 5px 0px 5px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  main {
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+      "h h"
+      "n n"
+      "ar as"
+      "f f";
+  }
+  .kartyak {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "n"
+      "ar"
+      "as"
+      "f";
+  }
+  .kartyak {
+    grid-template-columns: 1fr;
   }
 }
